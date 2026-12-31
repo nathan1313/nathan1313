@@ -11,6 +11,7 @@ Outside the day job, I like building cross-platform apps and developer tools end
 - [**hermes-chrome-bridge**](https://github.com/nathan1313/hermes-chrome-bridge) — Chrome MV3 extension, WebSocket relay, and MCP server for driving your own browser session
 - [**cross-platform-e2ee-relay**](https://github.com/nathan1313/cross-platform-e2ee-relay) — Byte-for-byte E2EE sealed envelopes & safety numbers across Swift CryptoKit, WebCrypto, and Kotlin
 - [**cf-worker-ai-proxy**](https://github.com/nathan1313/cf-worker-ai-proxy) — Hardened Cloudflare Worker LLM gateway (JWKS auth, Durable Object rate limiting, PII scrubbing, failover)
+- [**mobile-iap-verifier**](https://github.com/nathan1313/mobile-iap-verifier) — Zero-dependency WebCrypto verifier for Apple StoreKit 2 JWS (`x5c` chains) and Google Play RTDN / Subscriptions v2
 - [**tiny-closed-vocab-lm**](https://github.com/nathan1313/tiny-closed-vocab-lm) — 2.96 MB int8-quantized Transformer trainer + Swift (`vDSP`) and Kotlin on-device runtimes
 - [**multi-site-cloudflare-nextjs-starter**](https://github.com/nathan1313/multi-site-cloudflare-nextjs-starter) — Config-driven multi-site Next.js 16 + Cloudflare Pages + Supabase Turborepo starter
 
